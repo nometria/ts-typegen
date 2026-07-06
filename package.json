@@ -1,0 +1,32 @@
+{
+  "name": "ts-typegen",
+  "version": "0.1.0",
+  "description": "Generate TypeScript types (and optional Zod schemas) from a JSON Schema or JSON sample.",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "ts-typegen": "cli.js"
+  },
+  "repository": "github:nometria/ts-typegen",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "json-schema",
+    "typescript",
+    "codegen",
+    "types",
+    "zod",
+    "quicktype-alternative"
+  ],
+  "files": [
+    "index.js",
+    "cli.js",
+    "README.md"
+  ]
+}
